@@ -1,39 +1,19 @@
+<!-- file: docs/index.html -->
 <!DOCTYPE html>
 <html lang="es">
   <head>
-    <meta charset="utf-8">
-    <!-- file: docs/index.html -->
-    <!--
-      PÁGINA PERSONAL — portada del portafolio
-      ──────────────────────────────────────────────────────────────
-      Si ya hiciste tu perfil en el Laboratorio 1, trae aquí su
-      contenido. Las rutas de esta página ya están ajustadas al
-      portafolio; no copies las del laboratorio, que usaban ../../
-
-      Qué editar:
-        • El <title>, el <link> a tu hoja de estilos y la descripción.
-        • Nombre, tagline y todos los marcadores con la forma {{TEXTO}}.
-        • Las cuatro rutas de la fotografía (src y srcset).
-      Qué NO cambiar:
-        • Estructura (header / aside / main / footer).
-        • El enlace "Mis entregas" (./modulos/index.html).
-        • Rutas a los logos institucionales (./assets/img/).
-
-      Nombres de archivo, si te llamas Juan Pérez:
-        assets/css/about-perez-juan.css
-        assets/img/foto-perez-juan-{160,320,480,640}.webp
-      Borra este comentario cuando termines.
-    -->
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Nombre Apellidos — Perfil</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Abdel Ramos — Perfil</title>
 
     <!-- CSS específico de esta página -->
-    <link rel="stylesheet" href="./assets/css/about-apellidos-nombre.css">
+    <link rel="stylesheet" href="./assets/css/about-ramos-abdel.css" />
 
     <!-- Descripción breve (práctica de metadatos/SEO) -->
     <meta
       name="description"
-      content="Perfil de estudiante — Licenciatura en Desarrollo y Gestión de Software (UTP FISC Veraguas)">
+      content="Perfil de estudiante — Licenciatura en Desarrollo y Gestión de Software (UTP FISC Veraguas)"
+    />
   </head>
   <body>
     <!-- Contenedor principal (layout en Grid definido en el CSS) -->
@@ -51,8 +31,8 @@
           </div>
 
           <!-- EDITA: nombre y tagline -->
-          <h1 class="nombre">Nombre Apellidos</h1>
-          <p class="tagline">Estudiante de Desarrollo de Software · {{GRUPO}}-{{NN}}</p>
+          <h1 class="nombre">Abdel Ramos</h1>
+          <p class="tagline">Estudiante de Licenciatura en Desarrollo y Gestión de Software</p>
         </div>
 
         <!-- Logos institucionales (no cambiar rutas) -->
@@ -60,11 +40,13 @@
           <img
             class="logo"
             src="./assets/img/logo-utp.svg"
-            alt="Logo UTP">
+            alt="Logo UTP"
+          />
           <img
             class="logo"
             src="./assets/img/logo-fisc.svg"
-            alt="Logo FISC">
+            alt="Logo FISC"
+          />
         </div>
       </header>
 
@@ -72,19 +54,20 @@
       <aside class="sidebar">
         <figure class="perfil">
           <img
-            src="./assets/img/foto-apellidos-nombre-480.webp"
+            src="./assets/img/foto-ramos-abdel-480.webp"
             srcset="
-              ./assets/img/foto-apellidos-nombre-160.webp 160w,
-              ./assets/img/foto-apellidos-nombre-320.webp 320w,
-              ./assets/img/foto-apellidos-nombre-480.webp 480w,
-              ./assets/img/foto-apellidos-nombre-640.webp 640w
+              ./assets/img/foto-ramos-abdel-160.webp 160w,
+              ./assets/img/foto-ramos-abdel-320.webp 320w,
+              ./assets/img/foto-ramos-abdel-480.webp 480w,
+              ./assets/img/foto-ramos-abdel-640.webp 640w
             "
             sizes="(max-width: 700px) 128px, 160px"
-            alt="Nombre Apellidos, estudiante de LDGS UTP FISC Veraguas"
+            alt="Fotografía de Abdel Ramos, estudiante de LDGS UTP FISC Veraguas"
             width="160"
             height="160"
             loading="lazy"
-            decoding="async">
+            decoding="async"
+          />
           <figcaption>
             Licenciatura en Desarrollo y Gestión de Software
           </figcaption>
@@ -94,13 +77,13 @@
           <h2>Contacto</h2>
           <ul class="lista-contacto">
             <li>
-              <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+              <a href="mailto:323233331+abdel-ramos@users.noreply.github.com">323233331+abdel-ramos@users.noreply.github.com</a>
             </li>
             <li>
-              <a target="_blank" rel="noopener noreferrer" href="{{LINKEDIN}}">LinkedIn</a>
+              <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/abdel-said-ramos-rodríguez31">LinkedIn</a>
             </li>
             <li>
-              <a target="_blank" rel="noopener noreferrer" href="{{GITHUB}}">GitHub</a>
+              <a target="_blank" rel="noopener" href="https://github.com/abdel-ramos">GitHub</a>
             </li>
             <li>
               <a href="./modulos/index.html">Mis entregas del curso</a>
@@ -115,77 +98,31 @@
           <h3>Lenguajes</h3>
           <div class="chips">
             <span class="chip">Java</span>
-            <span class="chip">JavaScript</span>
-            <span class="chip">Python</span>
+            <span class="chip">C#</span>
+            <span class="chip">C++</span>
             <span class="chip">SQL</span>
-          </div>
-
-          <h3>Frameworks & Librerías</h3>
-          <div class="chips">
-            <span class="chip">Spring Boot</span>
-            <span class="chip">React</span>
-            <span class="chip">Node.js</span>
           </div>
 
           <h3>Bases de datos</h3>
           <div class="chips">
             <span class="chip">MySQL</span>
-            <span class="chip">PostgreSQL</span>
+            <span class="chip">SQL Server</span>
           </div>
 
           <h3>Herramientas</h3>
           <div class="chips">
             <span class="chip">Git</span>
-            <span class="chip">Docker</span>
-            <span class="chip">Postman</span>
             <span class="chip">Figma</span>
           </div>
 
-          <h3>Metodologías</h3>
-          <div class="chips">
-            <span class="chip">Scrum</span>
-            <span class="chip">Kanban</span>
-          </div>
         </section>
       </aside>
 
       <!-- Columna derecha (contenido principal) -->
       <main class="contenido">
-        <section class="resumen card">
+         <section class="resumen card">
           <h2>Acerca de mí</h2>
-          <p>{{RESUMEN_BREVE_ELEVATOR_PITCH}}</p>
-        </section>
-
-        <!-- Duplica <article.proyecto> por cada proyecto -->
-        <section class="proyectos card">
-          <h2>Proyectos destacados</h2>
-          <div class="proyectos-flex">
-            <article class="proyecto">
-              <header class="proyecto-head">
-                <h3>{{NOMBRE_PROYECTO}}</h3>
-                <div class="proyecto-links">
-                  <a target="_blank" rel="noopener noreferrer" href="{{URL_GITHUB}}">Código</a>
-                  <a target="_blank" rel="noopener noreferrer" href="{{URL_DEMO}}">Demo</a>
-                </div>
-              </header>
-              <p>{{DESCRIPCION_PROYECTO}}</p>
-              <p class="rol"><strong>Rol:</strong> {{ROL}}</p>
-              <p class="tech"><strong>Tecnologías:</strong> {{TECNOLOGIAS}}</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="experiencia card">
-          <h2>Experiencia</h2>
-          <ul class="timeline">
-            <li>
-              <div class="item">
-                <h3>{{CARGO}} — {{ORGANIZACION}}</h3>
-                <span class="meta">{{FECHA}}</span>
-                <p>{{RESPONSABILIDADES_LOGROS}}</p>
-              </div>
-            </li>
-          </ul>
+          <p>Estudiante de la Licenciatura en Desarrollo y Gestión de Software en la UTP, Centro Regional de Veraguas. He trabajado con Java, C#, C++ y SQL, y uso Git para el control de versiones. Busco seguir aprendiendo y ganar experiencia trabajando en equipo, fortaleciendo mis habilidades para un futuro como fullstack developer.</p>
         </section>
 
         <section class="educacion card">
@@ -193,25 +130,11 @@
           <ul class="listado-simple">
             <li>
               <strong>Licenciatura en Desarrollo y Gestión de Software</strong>
-              — UTP, Centro Regional de Veraguas ({{ANIO_INICIO}}–{{ANIO_FIN}})
+              — UTP, Centro Regional de Veraguas (2024–2028)
             </li>
           </ul>
         </section>
 
-        <section class="certificaciones card">
-          <h2>Certificaciones y Cursos</h2>
-          <ul class="listado-simple">
-            <li>{{CERTIFICACION_1}}</li>
-            <li>{{CURSO_1}}</li>
-          </ul>
-        </section>
-
-        <section class="extra card">
-          <h2>Logros · Artículos · Intereses</h2>
-          <ul class="listado-simple">
-            <li>{{LOGRO_O_ARTICULO}}</li>
-          </ul>
-        </section>
       </main>
 
       <footer class="footer">
